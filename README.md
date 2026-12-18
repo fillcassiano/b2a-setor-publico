@@ -1,4 +1,4 @@
-# Projeto Setor Público — B2A Agentes de IA
+# Projeto Setor Público: B2A Agentes de IA
 
 Órgão-modelo fictício **Prefeitura de Santa Clara** (dados sintéticos)
 com a cadeia principal de agentes de atendimento ao cidadão construída e
@@ -31,7 +31,7 @@ rotulado.
 
 Um validador independente por agente em `validacao/validar_agente_0X.py`,
 resultado real em `validacao/resultado_agente_0X.md`. **Status: 6/6
-agentes validados sem divergências** — 2 prazos vencidos, 3 vencendo,
+agentes validados sem divergências**, 2 prazos vencidos, 3 vencendo,
 2 processos parados; 7 demandas direcionadas (5 completas); 4 protocolos
 gerados; 10 atendimentos (7 respondidos, 3 encaminhados).
 
