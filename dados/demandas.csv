@@ -1,0 +1,9 @@
+demanda_id,canal,servico_id,documentos_apresentados,data_entrada
+D01,presencial,S02,documento_foto;numero_inscricao_imovel,2026-12-17
+D02,site,S01,requerimento;documento_foto;escritura_imovel,2026-12-17
+D03,presencial,S03,documento_foto;comprovante_residencia;comprovante_renda,2026-12-16
+D04,whatsapp,,,2026-12-17
+D05,site,S05,documento_crianca;comprovante_residencia;historico_escolar,2026-12-17
+D06,presencial,S04,requerimento;documento_foto,2026-12-16
+D07,whatsapp,S06,documento_foto;endereco_coleta,2026-12-17
+D08,site,S01,requerimento;documento_foto;escritura_imovel;planta_projeto,2026-12-17

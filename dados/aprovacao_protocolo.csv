@@ -1,0 +1,6 @@
+demanda_id,decisao,observacao
+D01,APROVADO,simulação de aprovação de servidor para validação do projeto
+D03,APROVADO,simulação de aprovação de servidor para validação do projeto
+D05,APROVADO,simulação de aprovação de servidor para validação do projeto
+D07,RECUSADO,servidor quer conferir o endereço de coleta antes de protocolar (simulação)
+D08,APROVADO,simulação de aprovação de servidor para validação do projeto

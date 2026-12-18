@@ -1,0 +1,7 @@
+servico_id,nome,setor_responsavel,documentos_exigidos,prazo_resposta_dias,local
+S01,Alvará de construção,Obras,requerimento;documento_foto;escritura_imovel;planta_projeto,30,"Central de Atendimento, térreo"
+S02,IPTU — segunda via,Finanças,documento_foto;numero_inscricao_imovel,2,"Central de Atendimento, térreo"
+S03,Cadastro em programa social,Assistência Social,documento_foto;comprovante_residencia;comprovante_renda,15,CRAS Central
+S04,Licença ambiental simples,Meio Ambiente,requerimento;documento_foto;planta_area;comprovante_endereco_atividade,20,Secretaria de Meio Ambiente
+S05,Matrícula escolar,Educação,documento_crianca;comprovante_residencia;historico_escolar,5,Secretaria de Educação
+S06,Coleta de entulho,Serviços Urbanos,documento_foto;endereco_coleta,7,"Central de Atendimento, térreo"

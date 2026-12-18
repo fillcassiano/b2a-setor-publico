@@ -1,0 +1,57 @@
+{
+ "orgao": "Prefeitura de Santa Clara",
+ "data_referencia": "2026-12-17",
+ "vencidos": [
+  "PRT-1001",
+  "PRT-1007"
+ ],
+ "vencendo": [
+  "PRT-1002",
+  "PRT-1003",
+  "PRT-1008"
+ ],
+ "parados": [
+  "PRT-1001",
+  "PRT-1004"
+ ],
+ "triagem_setor": {
+  "D01": "Finanças",
+  "D02": "Obras",
+  "D03": "Assistência Social",
+  "D05": "Educação",
+  "D06": "Meio Ambiente",
+  "D07": "Serviços Urbanos",
+  "D08": "Obras"
+ },
+ "sem_identificacao": [
+  "D04"
+ ],
+ "completas": [
+  "D01",
+  "D03",
+  "D05",
+  "D07",
+  "D08"
+ ],
+ "faltantes": {
+  "D02": [
+   "planta_projeto"
+  ],
+  "D06": [
+   "planta_area",
+   "comprovante_endereco_atividade"
+  ]
+ },
+ "consultas_desfecho": {
+  "C01": "RESPONDIDA",
+  "C02": "RESPONDIDA",
+  "C03": "RESPONDIDA",
+  "C04": "RESPONDIDA",
+  "C05": "ENCAMINHADA",
+  "C06": "ENCAMINHADA",
+  "C07": "RESPONDIDA",
+  "C08": "RESPONDIDA",
+  "C09": "RESPONDIDA",
+  "C10": "ENCAMINHADA"
+ }
+}

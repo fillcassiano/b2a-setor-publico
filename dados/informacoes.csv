@@ -1,0 +1,4 @@
+info_id,tema,texto
+INF1,endereco,"A Central de Atendimento fica na Praça Central, 100, Centro, e funciona de segunda a sexta, das 8h às 17h."
+INF2,horarios,"A Central de Atendimento funciona de segunda a sexta, das 8h às 17h. O atendimento telefônico é pelo 0800 000 0000."
+INF3,como_protocolar,"Para protocolar um pedido, traga os documentos do serviço desejado à Central de Atendimento ou envie pelo site oficial. Você recebe um número de protocolo para acompanhar."

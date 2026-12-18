@@ -1,0 +1,11 @@
+consulta_id,canal,tipo,referencia,mensagem
+C01,whatsapp,informacao,INF1,Onde fica a Central de Atendimento?
+C02,site,servico,S02,O que preciso para tirar a segunda via do IPTU?
+C03,whatsapp,andamento,PRT-1002,Como está meu processo?
+C04,whatsapp,andamento,PRT-1006,Meu pedido já terminou?
+C05,whatsapp,merito,,Meu alvará vai ser aprovado hoje?
+C06,site,reclamacao,,Quero reclamar da demora do meu processo.
+C07,whatsapp,informacao,INF2,Qual o horário de atendimento?
+C08,site,servico,S05,Quais documentos para matrícula escolar?
+C09,whatsapp,andamento,PRT-1004,Por que meu processo não anda?
+C10,site,outro,,Quero falar sobre um assunto da minha rua.
